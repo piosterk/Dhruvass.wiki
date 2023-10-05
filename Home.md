@@ -14,7 +14,7 @@ local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/pios
 local Loaded = Dhruvass:Load({
 	RemoveLastSession = true, -- For debugging
 	KeySystem = {
-		Changelog = "• I got bitches!!!"
+		Changelog = "• I got bitches!!!",
 		IsRequired = true, -- Is it?
 		Keys = {
 			"Dhruv",
@@ -32,7 +32,7 @@ local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/pios
 local Loaded = Dhruvass:Load({
 	RemoveLastSession = true, -- For debugging
 	KeySystem = {
-		Changelog = "• I got bitches!!!"
+		Changelog = "• I got bitches!!!",
 		IsRequired = true, -- Is it?
 		Keys = {
 			"Dhruv",
@@ -59,7 +59,7 @@ local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/pios
 local Loaded = Dhruvass:Load({
 	RemoveLastSession = true, -- For debugging
 	KeySystem = {
-		Changelog = "• I got bitches!!!"
+		Changelog = "• I got bitches!!!",
 		IsRequired = true, -- Is it?
 		Keys = {
 			"Dhruv",
@@ -80,6 +80,7 @@ local ExampleWindow = Loaded:Window({
 
 local ExampleTab = ExampleWindow:Tab({
 	Title = "Tab",
-	Description = "Idk"
+	Description = "Example",
+        Image = "rbxassetid://0" -- Image Id
 })
 ```
