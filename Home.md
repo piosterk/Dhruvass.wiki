@@ -46,7 +46,7 @@ local ExampleWindow = Loaded:Window({
 	Title = "Dhruvass Library",
 	Description = "Example Window",
 	User = {
-		Username = game.Players.LocalPlayer,
+		Username = game.Players.LocalPlayer.Name,
 		Membership = "Tester"
 	}
 })
@@ -73,7 +73,7 @@ local ExampleWindow = Loaded:Window({
 	Title = "Dhruvass Library",
 	Description = "Example Window",
 	User = {
-		Username = game.Players.LocalPlayer,
+		Username = game.Players.LocalPlayer.Name,
 		Membership = "Tester"
 	}
 })
@@ -82,5 +82,21 @@ local ExampleTab = ExampleWindow:Tab({
 	Title = "Tab",
 	Description = "Example",
         Image = "rbxassetid://0" -- Image Id
+})
+
+local ExampleSection = ExampleTab:Section({
+	Title = "Elements",
+	Side = 1 -- 1 = Left, 2 = Right
+})
+```
+
+## Buttons
+
+```lua
+ExampleSection:Button({
+	Name = "I'm a button!",
+	Callback = function()
+		print("Button Clicked!")
+	end
 })
 ```
