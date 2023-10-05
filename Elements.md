@@ -1,5 +1,3 @@
-# Elements
-
 ## Loading up!
 
 ```lua
