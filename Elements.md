@@ -1,7 +1,7 @@
 ## Loading up!
 
 ```lua
-local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/piosterk/Dhruvass/main/obfuscated.lua"))()
+local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/piosterk/Dhruvass/main/minified.lua"))()
 local Loaded = Dhruvass:Load()
 ```
 
