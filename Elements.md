@@ -2,13 +2,12 @@
 
 ```lua
 local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/piosterk/Dhruvass/main/minified.lua"))()
-local Loaded = Dhruvass:Load()
 ```
 
 ## Adding Key System
 
 ```lua
-local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/piosterk/Dhruvass/main/obfuscated.lua"))()
+local Dhruvass = loadstring(game:HttpGet("https://raw.githubusercontent.com/piosterk/Dhruvass/main/minified.lua"))()
 local Loaded = Dhruvass:Load({
 	RemoveLastSession = true, -- For debugging
 	KeySystem = {
