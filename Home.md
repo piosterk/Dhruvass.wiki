@@ -1,4 +1,4 @@
-# Welcome to the Dhruvass wiki!
+# Examples!
 
 ## Loading up!
 
